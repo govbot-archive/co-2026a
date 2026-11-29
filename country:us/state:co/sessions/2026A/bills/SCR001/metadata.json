@@ -1,0 +1,136 @@
+{
+  "legislative_session": "2026A",
+  "identifier": "SCR 001",
+  "title": "Areas of Local Preemption",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Local Government",
+    "State Government"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "The concurrent resolution provides that, within the territorial limits and jurisdiction of an enacting local government, a local ordinance, code, regulation, or other law enacted by a local government supersedes any conflicting state law in the following areas:Permitting of construction, development, or land access;Zoning and planning;Land use decisions;Siting of utilities and infrastructure;Mineral resource areas;Natural hazard areas;Areas containing, or having a significant impact upon, historical, natural, or archaeological resources of statewide importance;Areas around key facilities in which development may have a material effect upon the key facility or the surrounding community;Site selection and construction of major new domestic water and sewage treatment systems and major extensions of existing domestic water and sewage treatment systems; Site selection and development of solid waste disposal sites;Site selection of airports;Site selection of rapid or mass transit terminals, stations, and fixed guideways;Site selection of arterial highways, arterial interchanges, and collector highways;Site selection and construction of major facilities of a public utility;Site selection and development of new communities;Efficient utilization of municipal and industrial water projects;Conduct of nuclear detonations; andThe use of geothermal resources for the commercial production of electricity.(Note: This summary applies to the reengrossed version of this concurrent resolution as introduced in the second house.)"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-co-2026a-scr1"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Senate Committee on Local Government & Housing Postpone Indefinitely",
+      "date": "2026-05-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Local Government",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:13Z"
+      }
+    },
+    {
+      "description": "Introduced In Senate - Assigned to Local Government & Housing",
+      "date": "2026-04-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [
+        {
+          "name": "Local Government & Housing",
+          "entity_type": "organization",
+          "organization_id": null
+        },
+        {
+          "name": "Local Government",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:13Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "R. Pelton",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"R. Pelton\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_files/114806/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-04-16",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Committee Report for Local Government & Housing on 05/06/2026",
+      "links": [
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/beta.leg.colorado.gov/f74da7b37293cfd434175f439a2b5f92",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Initial Fiscal Note",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_files/115393/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-04-28",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://leg.colorado.gov/bills/SCR26-001",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:co/government",
+    "name": "Colorado",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:co"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:13Z",
+    "text_extraction_unavailable": {
+      "reason": "no_text_layer",
+      "checked_at": "2026-09-07T13:03:50.216552Z"
+    },
+    "text_extraction_latest_update": "2026-09-29T17:16:55.962073Z"
+  }
+}

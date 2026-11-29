@@ -1,0 +1,152 @@
+{
+  "legislative_session": "2026A",
+  "identifier": "HB 1190",
+  "title": "Alcohol Beverage Manufacturer Sales",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Business & Economic Development",
+    "Liquor, Tobacco, & Marijuana"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "The bill creates an expanded sales room permit, which authorizes a manufacturer, limited winery, or wholesaler that manufactures beer (producer) to:Operate a restaurant at the producer's sales room; orSell or provide alcohol beverages that are not manufactured by the permit holder by the drink for consumption at the sales room if the alcohol beverage is a craft product.A producer must obtain a separate expanded sales room permit for each location. To obtain an expanded sales room permit, a producer must apply to the state licensing authority. To operate an expanded sales room, the producer must:Have sandwiches and light snacks available for consumption on the premises; andNot sell at the sales room the authorized alcohol beverages in an amount in excess of 50% of the total sales of alcohol beverages.The state licensing authority will establish the application fee for an expanded sales room permit.The bill authorizes a vintner's restaurant licensee to sell and ship wine directly to an individual who has joined a winery club. To create a winery club, the vintner's restaurant licensee must obtain and retain, for as long as the club is active, each member's name, address, and age and a record of how the member's age was verified. To join a winery club, an individual must apply to the vintner's restaurant that created the winery club. To ship wine to an address, a vintner's restaurant licensee must verify the recipient is a member of the club and that the delivery address is the same address on file for the member.Under current law, a distillery pub licensee may sell its spirits at wholesale in an amount up to 2,700 liters per product per year. The bill raises the limit to 8,100 liters per product per year.(Note: This summary applies to this bill as introduced.)"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-co-2026a-hb1190"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Committee on Business Affairs & Labor Postpone Indefinitely",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:11Z"
+      }
+    },
+    {
+      "description": "Introduced In House - Assigned to Business Affairs & Labor",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [
+        {
+          "name": "Business Affairs & Labor",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:11Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "M. Martinez",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M. Martinez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "M. Soper",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M. Soper\"}",
+      "organization_id": null
+    },
+    {
+      "name": "W. Lindstedt",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"W. Lindstedt\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_files/111533/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-02-09",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Committee Report for Business Affairs & Labor on 03/26/2026",
+      "links": [
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/beta.leg.colorado.gov/1a8ac973c5151bf745cc80467a3808fd",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_files/117151/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-06-08",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Initial Fiscal Note",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_files/113087/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-03-10",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://leg.colorado.gov/bills/HB26-1190",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:co/government",
+    "name": "Colorado",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:co"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:11Z",
+    "text_extraction_unavailable": {
+      "reason": "no_text_layer",
+      "checked_at": "2026-09-07T13:19:23.181477Z"
+    },
+    "text_extraction_latest_update": "2026-09-29T17:24:22.439999Z"
+  }
+}

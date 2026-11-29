@@ -1,0 +1,201 @@
+{
+  "legislative_session": "2026A",
+  "identifier": "HB 1124",
+  "title": "Electrical Generation & Distribution Resiliency",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Energy"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "The bill creates the Colorado electric grid resiliency task force (task force) to study the issue of grid resilience and to make recommendations to the governor and the general assembly. The task force is 18 members.\u00a0\u00a0\u00a0\u00a0\u00a0The president of the senate and the speaker of the house of representatives shall organize and call the first meeting of the task force by November 28, 2026. The task force meets at least once every month until it completes its duties, but the chair may call additional meetings. Upon request by the task force, the department of regulatory agencies shall provide office space, equipment, and staff services as necessary.\u00a0\u00a0\u00a0\u00a0\u00a0The task force has the following duties on a biennial basis:Doing a rigorous, uniform engineering assessment of every covered transformer in Colorado;Developing a prioritized statewide hardening and spare-transformer plan with cost estimates, cost-benefit analyses, and recommended funding mechanisms;Recommending rules, legislation, and interstate or federal cost-sharing arrangements and publishing a report detailing these recommendations; andReporting its findings to the house of representatives energy and environment committee and the senate transportation and energy committee.\u00a0\u00a0\u00a0\u00a0\u00a0The bill sets minimum technical standards for the assessment, plan, and recommendations.\u00a0\u00a0\u00a0\u00a0\u00a0A transmission-owning entity must participate in the task force assessment and provide any requested data. These entities may recover reasonable and prudent costs incurred to comply with the bill through rates, member assessments, or ordinary budgeting processes.\u00a0\u00a0\u00a0\u00a0\u00a0Owners or operators of covered transformers are required to file with the federal energy regulatory commission a report, marked as \"Critical Energy/Electric Infrastructure Information\". Standards are set for the report. Biennially, the public utilities commission must prepare a summary of the report and present it to the house of representatives energy and environment committee and the senate transportation and energy committee.\u00a0\u00a0\u00a0\u00a0\u00a0The public utilities commission must adopt rules requiring implementation of the highest-priority hardware-based mitigation measures identified by the task force unless equivalent protection is demonstrated.\u00a0\u00a0\u00a0\u00a0\u00a0The task force repeals on September 1, 2031. Before the repeal, it is scheduled for review under the sunset law.(Note: This summary applies to this bill as introduced.)"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-co-2026a-hb1124"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Committee on Energy & Environment Postpone Indefinitely",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:11Z"
+      }
+    },
+    {
+      "description": "Introduced In House - Assigned to Energy & Environment",
+      "date": "2026-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [
+        {
+          "name": "Energy & Environment",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:11Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "K. DeGraaf",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"K. DeGraaf\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_files/111286/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-02-04",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Amendment L.006",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_amendments/18275/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-03-05",
+      "classification": ""
+    },
+    {
+      "note": "Amendment L.005",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_amendments/18276/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-03-05",
+      "classification": ""
+    },
+    {
+      "note": "Amendment L.004",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_amendments/18277/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-03-05",
+      "classification": ""
+    },
+    {
+      "note": "Amendment L.003",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_amendments/18271/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-03-05",
+      "classification": ""
+    },
+    {
+      "note": "Amendment L.002",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_amendments/18272/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-03-05",
+      "classification": ""
+    },
+    {
+      "note": "Amendment L.001",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_amendments/18273/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-03-05",
+      "classification": ""
+    },
+    {
+      "note": "Committee Report for Energy & Environment on 03/05/2026",
+      "links": [
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/beta.leg.colorado.gov/851f971e57b926272c4f137a6ea60de2",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_files/116847/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-06-01",
+      "classification": "fiscal-note"
+    },
+    {
+      "note": "Initial Fiscal Note",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_files/112516/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-02-23",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://leg.colorado.gov/bills/HB26-1124",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:co/government",
+    "name": "Colorado",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:co"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:11Z",
+    "text_extraction_unavailable": {
+      "reason": "no_text_layer",
+      "checked_at": "2026-09-07T12:54:35.474374Z"
+    },
+    "text_extraction_latest_update": "2026-09-29T17:22:27.650782Z"
+  }
+}

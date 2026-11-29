@@ -1,0 +1,132 @@
+{
+  "legislative_session": "2026A",
+  "identifier": "HB 1104",
+  "title": "Credit Agency Voter Address Verification",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Elections & Redistricting"
+  ],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "The bill requires the secretary of state (secretary) to cause to be conducted an annual change of address search of the computerized statewide voter registration list (statewide list) using a third-party credit bureau (credit bureau) to verify voters' address information. All electors in the statewide list are included in the search, except participants in the state address confidentiality program and electors, including first responders, enrolled as confidential voters. The secretary is allowed to transmit to the credit bureau only electors' names, birth years, and residential addresses. Within 30 days of receipt, the credit bureau must compare this information to its database and identify any discrepancy in address information. Within 30 days of this comparison, the credit bureau must create and transmit to the secretary a list of all electors with a discrepancy in address information, including the address information for each elector from the credit bureau's database. The secretary must then distribute this information to the relevant county clerks and recorders for further verification and possible action, in their discretion and in accordance with existing law.\u00a0\u00a0\u00a0\u00a0\u00a0Prior to transmitting any voter registration information, the secretary must retain the credit bureau in accordance with the state \"Procurement Code\" and enter into an agreement that:Acknowledges and complies with the technological security measures previously developed by the secretary to prevent unauthorized access to the computerized statewide voter registration list;Acknowledges and complies with the technological security requirements for the exchange or transfer of data related to voter registration between the secretary and any other agency as if the credit bureau is such an agency;Prohibits the credit bureau from selling, disclosing, or otherwise releasing the voter registration information transmitted by the secretary.The secretary may establish rules necessary to implement and administer the address verification program.(Note: This summary applies to this bill as introduced.)"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-co-2026a-hb1104"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Committee on State, Civic, Military, & Veterans Affairs Postpone Indefinitely",
+      "date": "2026-02-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:12Z"
+      }
+    },
+    {
+      "description": "Introduced In House - Assigned to State, Civic, Military, & Veterans Affairs",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [
+        {
+          "name": "State, Civic, Military, & Veterans Affairs",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:54:12Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "M. Bradfield",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"M. Bradfield\"}",
+      "organization_id": null
+    },
+    {
+      "name": "C. Simpson",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"C. Simpson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_files/111209/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-02-03",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Committee Report for State, Civic, Military, & Veterans Affairs on 02/23/2026",
+      "links": [
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/beta.leg.colorado.gov/ac65c602c44a1c16834d20aaf8effcbe",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": "committee-report"
+    },
+    {
+      "note": "Initial Fiscal Note",
+      "links": [
+        {
+          "url": "https://leg.colorado.gov/bill_files/112314/download",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-02-19",
+      "classification": "fiscal-note"
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://leg.colorado.gov/bills/HB26-1104",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:co/government",
+    "name": "Colorado",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:co"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T18:54:12Z",
+    "text_extraction_unavailable": {
+      "reason": "no_text_layer",
+      "checked_at": "2026-09-07T13:07:53.047968Z"
+    },
+    "text_extraction_latest_update": "2026-09-29T17:24:19.105506Z"
+  }
+}
